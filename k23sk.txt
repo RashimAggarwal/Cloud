@@ -1,0 +1,1 @@
+this is a new sample text fileto be staged in git
